@@ -1,0 +1,18 @@
+Gobuster v3.8.2 — directory enumeration against http://10.64.186.136
+Wordlist: /usr/share/dirb/wordlists/big.txt
+Extensions: php,txt,html
+
+.htaccess       (403)
+.htaccess.html  (403)
+.htaccess.txt   (403)
+.htpasswd       (403)
+.htaccess.php   (403)
+.htpasswd.php   (403)
+.htpasswd.txt   (403)
+.htpasswd.html  (403)
+index.html      (200, 2506 bytes)
+island          (301 -> /island/)
+server-status   (403)
+
+Progress: 81876/81876 (100%)
+Finished.

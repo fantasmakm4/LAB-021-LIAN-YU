@@ -1,0 +1,27 @@
+# Evidencias privadas: no subir credenciales, banderas ni capturas sensibles.
+05-Evidencias/privado/*
+!05-Evidencias/privado/.gitkeep
+
+# Archivos de trabajo locales y datos recuperados del objetivo.
+*.key
+*.pem
+*.pcap
+*.zip
+*.ticket
+*.cred
+*password*
+*passwd*
+user.txt
+root.txt
+ss.zip
+other_user.txt
+Leave_me_alone.png
+Leave_me_alone_fixed.png
+Queen's_Gambit.png
+aa.jpg
+passwd.txt
+shado
+
+# Fuentes y fondo usados para generar la portada; se publica solo el PNG final.
+04-Imagenes/*-source.svg
+04-Imagenes/*-fondo.png

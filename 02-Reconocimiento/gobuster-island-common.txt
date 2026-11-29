@@ -1,0 +1,20 @@
+Gobuster v3.8.2 — directory enumeration against http://10.64.186.136/island/
+Wordlist: /usr/share/dirb/wordlists/common.txt
+Extensions: php,txt,html
+
+.hta.php       (403)
+.hta           (403)
+.hta.html      (403)
+.htaccess      (403)
+.hta.txt       (403)
+.htaccess.php  (403)
+.htaccess.html (403)
+.htpasswd.html (403)
+.htpasswd.txt  (403)
+.htaccess.txt  (403)
+.htpasswd.php  (403)
+.htpasswd      (403)
+index.html     (200, 345 bytes)
+
+Progress: 18452/18452 (100%)
+Finished. No additional custom path was found with this wordlist.
